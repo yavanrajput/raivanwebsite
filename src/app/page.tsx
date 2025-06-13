@@ -8,7 +8,7 @@ import Portfolio from "@/Components/Portfolio";
 import Services from "@/Components/Services";
 import TechStack from "@/Components/TechStack";
 import Testimonials from "@/Components/Testimonials";
-import Image from "next/image";
+
 
 export default function Home() {
   return (

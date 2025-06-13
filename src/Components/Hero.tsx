@@ -95,7 +95,7 @@ const Hero: React.FC = () => {
             onClick={scrollToContact}
             className="group bg-gradient-to-r from-[#00FFB2] to-[#ABFFE6] text-[#08070E] px-8 py-4 rounded-full text-lg font-semibold hover:shadow-[0_0_40px_rgba(0,255,178,0.3)] transition-all duration-300 transform hover:scale-105"
           >
-            Let's Build the Future Together
+            Let&apos;s Build the Future Together
             <ArrowRight className="inline-block ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform duration-300" />
           </button>
         </div>

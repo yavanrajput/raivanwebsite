@@ -1,4 +1,5 @@
 "use client"
+import Image from "next/image"; 
 import React, { useState } from 'react';
 import { ExternalLink, Github } from 'lucide-react';
 import { useIntersectionObserver } from '@/hooks/useIntersectionObserver'
@@ -100,7 +101,7 @@ const Portfolio: React.FC = () => {
             <div className="relative group">
               <div className="absolute inset-0 bg-gradient-to-r from-[#00FFB2] to-[#ABFFE6] rounded-2xl blur-lg opacity-30 group-hover:opacity-50 transition-opacity duration-300" />
               <div className="relative bg-[#202026] rounded-2xl overflow-hidden border border-[#202026]">
-                <img
+                <Image
                   src={projects[activeProject].image}
                   alt={projects[activeProject].title}
                   className="w-full h-80 object-cover"

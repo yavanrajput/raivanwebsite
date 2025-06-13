@@ -1,4 +1,5 @@
 "use client"
+import Image from "next/image"; 
 import React, { useState, useEffect } from 'react';
 import { ChevronLeft, ChevronRight, Star } from 'lucide-react';
 import { useIntersectionObserver } from '@/hooks/useIntersectionObserver'
@@ -67,7 +68,7 @@ const Testimonials: React.FC = () => {
             What Our <span className="bg-gradient-to-r from-[#00FFB2] to-[#ABFFE6] bg-clip-text text-transparent">Clients Say</span>
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-            Don't just take our word for it. Here's what industry leaders say about our work.
+            Don&apos;t just take our word for it. Here&apos;s what industry leaders say about our work.
           </p>
         </div>
 
@@ -82,7 +83,7 @@ const Testimonials: React.FC = () => {
               <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
                 {/* Avatar and Info */}
                 <div className="text-center lg:text-left">
-                  <img
+                  <Image
                     src={testimonials[activeTestimonial].avatar}
                     alt={testimonials[activeTestimonial].name}
                     className="w-24 h-24 rounded-full mx-auto lg:mx-0 mb-4 border-2 border-[#00FFB2]"
@@ -106,7 +107,7 @@ const Testimonials: React.FC = () => {
                 {/* Testimonial Content */}
                 <div className="lg:col-span-2">
                   <div className="relative">
-                    <div className="text-6xl text-[#00FFB2] opacity-20 absolute -top-4 -left-2">"</div>
+                    <div className="text-6xl text-[#00FFB2] opacity-20 absolute -top-4 -left-2">&quot;</div>
                     <p className="text-xl md:text-2xl text-white leading-relaxed mb-6 relative z-10">
                       {testimonials[activeTestimonial].content}
                     </p>

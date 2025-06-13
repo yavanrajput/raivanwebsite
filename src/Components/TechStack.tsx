@@ -2,8 +2,8 @@
 import React from 'react';
 import { useIntersectionObserver } from '@/hooks/useIntersectionObserver'
 import { 
-  FaReact, FaAngular, FaVuejs, FaNodeJs, FaPython, FaJava, FaDocker, FaAws, FaGitAlt, FaRust, FaSwift,
-  FaMobileAlt, FaDatabase, FaCloud, FaJs, FaHtml5, FaCss3Alt, FaPhp, FaLaravel, FaUnity, FaGithub, FaGitlab
+  FaReact, FaAngular, FaVuejs, FaNodeJs, FaPython, FaJava, FaDocker, FaAws,  FaRust, FaSwift,
+  FaMobileAlt, FaDatabase,  FaJs,   FaPhp, FaLaravel, FaUnity,  
 } from 'react-icons/fa';
 import { SiNextdotjs, SiNuxtdotjs, SiSvelte, SiTailwindcss, SiFramer, SiNestjs, SiExpress, SiSolidity, SiEthers, SiTensorflow, SiPytorch, SiOpenai, SiUnrealengine, SiFlutter, SiKotlin, SiKubernetes, SiPostgresql, SiMongodb, SiGraphql } from 'react-icons/si';
 
@@ -91,7 +91,7 @@ const TechStack: React.FC = () => {
               <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6">
                 {technologies
                   .filter(tech => tech.category === category)
-                  .map((tech, index) => (
+                  .map((tech, ) => (
                     <div
                       key={tech.name}
                       className="group bg-gradient-to-br from-[#202026] to-[#08070E] p-6 rounded-xl border border-[#202026] hover:border-[#00FFB2] transition-all duration-300 transform hover:scale-105 hover:shadow-[0_0_30px_rgba(0,255,178,0.2)] cursor-pointer relative"
